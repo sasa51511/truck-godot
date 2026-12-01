@@ -1,0 +1,355 @@
+12-01 12:55:57.337  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:55:57.536  5582  5582 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:58.095  5606  5606 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:58.169  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:55:58.606  5623  5623 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:58.678  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:55:58.963  5643  5643 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:59.077  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:55:59.304  5664  5664 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:59.497  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:55:59.506  5682  5682 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:59.716  5700  5700 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:59.828  5723  5723 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:55:59.842  1272  2961 W ChimeraConfigurator: Error syncing flags: zgv: COMMIT_TIMEOUT
+12-01 12:56:00.078  5740  5740 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:00.206  5759  5759 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:00.374  5776  5776 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:00.844  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:01.685  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:01.878  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:05.457  1658  1658 E A       : onError
+12-01 12:56:05.457  1658  1658 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-01 12:56:05.457  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-01 12:56:05.457  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-01 12:56:05.892  5821  5821 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:06.053  5842  5842 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:06.254  5863  5863 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:06.464  5880  5880 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:06.904  2955  3043 I godot   : MIRRORPOS rcam=(-1.854315, 2.8, -3.631088) truck=(0.151069, 0, -2.863992) cur=true
+12-01 12:56:06.968  5861  5897 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-01 12:56:08.231  1658  2258 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:08.384   283  3097 W resolv  : SSL_connect ssl error =5, mark 0xf0064: Connection refused
+12-01 12:56:08.826  1658  2258 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:09.093  1077  1094 W BaseSearchIndex: Error initial controller
+12-01 12:56:09.598  1658  2267 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:09.696  1077  4773 W BaseSearchIndex: Error initial controller
+12-01 12:56:09.917  1658  2267 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:10.037  2955  3043 I godot   : TP town want=2 from=-3.81861901283264 to=-64
+12-01 12:56:12.402   481   481 E PermissionControllerManager: Error updating user_sensitive flags for uid 10164
+12-01 12:56:12.804  5996  5996 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:13.040  6021  6021 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:16.667  6072  6072 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:16.813  6089  6089 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:17.033  6106  6106 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:17.170  6124  6124 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:18.735  1049  6146 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.client_error_logging [CONTEXT service_id=204 ]
+12-01 12:56:18.735  1049  6146 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.client_error_logging
+12-01 12:56:19.688  1077  5335 W BaseSearchIndex: Error initial controller
+12-01 12:56:19.999  1077  4774 W BaseSearchIndex: Error initial controller
+12-01 12:56:21.040  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:56:22.203  2955  3043 I godot   : TOWN day truck=(0, 0, -64)
+12-01 12:56:23.887  2133  6196 W DownloadManager: [3] Stop requested with status HTTP_DATA_ERROR: Local halt requested; job probably timed out
+12-01 12:56:25.269  2955  3043 I godot   : TP town want=3 from=-64 to=-88
+12-01 12:56:28.384  6255  6357 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.client_error_logging [CONTEXT service_id=340 ]
+12-01 12:56:28.636  6248  6463 I PTCommittedOperation: Receive new configuration for com.google.android.client_error_logging
+12-01 12:56:38.373  6248  6445 E bwfc    : Phenotype API error. Event # edax@b99955ed, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:38.772   481  1042 E RecoverySnapshotStorage: Error reading snapshot for 10120 from disk
+12-01 12:56:38.820   149   149 E keystore2: keystore2::error: In import_key.
+12-01 12:56:38.820   149   149 E keystore2:     3: Error::Rc(ResponseCode(4))
+12-01 12:56:39.885  6248  6330 E bwfc    : Phenotype API error. Event # edax@b403b5b1, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:39.998  2955  3043 I godot   : TOWN2 day truck=(0, 0, -88)
+12-01 12:56:40.301  6255  6659 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-01 12:56:41.100  1574  2154 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-01 12:56:41.106  6255  6459 I ActiveUnlock: Setting system trigger values from: active_unlock_on_face_errors=[-1] [CONTEXT service_id=327 ]
+12-01 12:56:41.117  1574  3009 I AiAiEcho: Settings cha with uri: content://settings/secure/active_unlock_on_face_errors
+12-01 12:56:43.302  2955  3043 I godot   : TP town want=2 from=-88 to=-336
+12-01 12:56:48.369  6248  6330 E bwfc    : Phenotype API error. Event # edax@30d41683, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:52.784  6248  6330 E bwfc    : Phenotype API error. Event # edax@2953a1ed, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:52.801  6248  6445 E bwfc    : Phenotype API error. Event # edax@4436f0c6, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:52.807  6248  6330 E bwfc    : Phenotype API error. Event # edax@d67cc7ab, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:53.038  6248  6445 E bwfc    : Phenotype API error. Event # edax@c37f513e, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:56:53.594  6758  6758 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:53.977  6793  6793 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:56.947  2955  3043 I godot   : TOWN night truck=(0, 0, -336) night=0.25914666666666
+12-01 12:56:58.207  6814  6814 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:56:58.393  6831  6831 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:57:00.095  2955  3043 I godot   : TP town want=5 from=-336 to=-474
+12-01 12:57:01.649  1658  2258 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:57:02.293  1077  1095 W BaseSearchIndex: Error initial controller
+12-01 12:57:02.437  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:57:02.727  1658  2267 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:57:03.424  1077  1207 W BaseSearchIndex: Error initial controller
+12-01 12:57:03.854  1658  2255 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:57:04.046  6880  6926 W NativeCrashHandlerImpl: java.lang.UnsatisfiedLinkError: dlopen failed: library "libnative_crash_handler_jni.so" not found
+12-01 12:57:05.591  1658  1658 E A       : onError
+12-01 12:57:05.591  1658  1658 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-01 12:57:05.591  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-01 12:57:05.591  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-01 12:57:07.747  6248  6312 E bwfc    : Phenotype API error. Event # edax@5e589937, EventCode: 5 [CONTEXT service_id=51 ]
+12-01 12:57:09.148   116   116 E prng_seeder:     Try again (os error 11))
+12-01 12:57:09.381     0     0 W         : Try again (os error 11))
+12-01 12:57:09.384  2955  3043 I godot   : DEPOT truck=(0, 0, -474)
+12-01 12:57:09.384  2955  3043 I godot   : AUDIOTEST peak eng=0.177 wind=0.005 rain=0.002 rms=0.177
+12-01 12:57:10.376  7052  7052 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:57:10.553  7071  7071 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:57:10.753  7088  7088 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:57:10.986  7106  7106 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-01 12:57:12.062  6248  6312 E bwfc    : Phenotype API error. Event # edax@1ef52b57, EventCode: 4 [CONTEXT service_id=51 ]
+12-01 12:57:12.479  2955  3043 I godot   : TP town want=4 from=-474 to=-690
+12-01 12:57:12.967  1077  1207 W BaseSearchIndex: Error initial controller
+12-01 12:57:13.314  1077  1095 W BaseSearchIndex: Error initial controller
+12-01 12:57:22.310  2955  3043 I godot   : BRIDGE truck=(0, 0, -690)
+12-01 12:57:24.642  1658  2268 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-01 12:57:25.432  2955  3043 I godot   : AUDIO rms=0.122 eng=0.122 wind=0.003 rain=0.000 speed=0.0 wmode=1
+12-01 12:57:25.433  2955  3043 I godot   : TP town want=1 from=-690 to=-855
+12-01 12:57:25.436  2955  3043 I godot   : WEATHER wmode=1 night=0 rain=0 exp=1 bgmul=1 fogsky=0.44999998807907
+12-01 12:57:41.021  2587  7241 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs ANDROID_EMU_hwc_color_transform ANDROID_EMU_hwc_display_power_mode GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-01 12:57:45.505  2955  3043 I godot   : TUNNEL1 entrance truck=(0, 0, -867.9108) tile_z=-880 speed=34.4
+12-01 12:57:48.555  2955  3043 I godot   : WEATHER wmode=1 night=0 rain=0 exp=1 bgmul=1 fogsky=0.44999998807907
+12-01 12:58:03.274  2955  3043 I godot   : TUNNEL2 middle truck=(0, 0, -883.3814) tile_z=-880 speed=40.8
+12-01 12:58:21.057  2955  3043 I godot   : TUNNEL3 exit truck=(0, 0, -900.8417) tile_z=-880 speed=44
+12-01 12:59:22.377  2955  3043 I godot   : WEATHER wmode=1 night=0 rain=0 exp=1 bgmul=1 fogsky=0.44999998807907
+12-01 12:59:25.257  1658  1658 E A       : onError
+12-01 12:59:25.257  1658  1658 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+12-01 12:59:25.257  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+12-01 12:59:25.257  1658  1658 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+12-01 12:59:25.267  1658  2324 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-01 12:59:27.375  2955  3043 I godot   : AUDIO rms=0.197 eng=0.196 wind=0.025 rain=0.000 speed=44.0 wmode=1
+12-01 12:59:42.060  2955  3043 I godot   : WEATHER wmode=1 night=0 rain=0 exp=1 bgmul=1 fogsky=0.44999998807907
+12-01 13:00:00.051   481  2672 W BatteryExternalStatsWorker: error reading Bluetooth stats: 11
+Physical size: 320x640
+wheel-0--1_rubber pos=(1.02, 0.5, -0.95) sz=(0.56, 2, 1.99)
+wheel-0--1_alloy pos=(1.09, 0.5, -0.95) sz=(0.58, 2, 1.99)
+wheel-0--1_steel pos=(1.16, 0.5, -0.95) sz=(0.15, 2, 1.97)
+wheel-0-1_rubber pos=(-1.03, 0.5, -0.95) sz=(0.56, 2, 1.99)
+wheel-0-1_alloy pos=(-1.1, 0.5, -0.95) sz=(0.58, 2, 1.99)
+wheel-0-1_steel pos=(-1.19, 0.5, -0.95) sz=(0.15, 2, 1.97)
+wheel-1--1_rubber pos=(0.9, 0.5, 1.1) sz=(1.08, 2, 1.99)
+wheel-1--1_alloy pos=(1.1, 0.5, 1.1) sz=(0.58, 2, 1.99)
+wheel-1--1_steel pos=(1.16, 0.5, 1.1) sz=(0.15, 2, 1.97)
+wheel-1-1_rubber pos=(-0.89, 0.5, 1.1) sz=(1.08, 2, 1.99)
+wheel-1-1_alloy pos=(-1.09, 0.5, 1.1) sz=(0.58, 2, 1.99)
+wheel-1-1_steel pos=(-1.19, 0.5, 1.1) sz=(0.15, 2, 1.97)
+wheel-2--1_rubber pos=(0.9, 0.5, 2.2) sz=(1.08, 2, 1.99)
+wheel-2--1_alloy pos=(1.1, 0.5, 2.2) sz=(0.58, 2, 1.99)
+wheel-2--1_steel pos=(1.16, 0.5, 2.2) sz=(0.15, 2, 1.97)
+wheel-2-1_rubber pos=(-0.89, 0.5, 2.2) sz=(1.08, 2, 1.99)
+wheel-2-1_alloy pos=(-1.09, 0.5, 2.2) sz=(0.58, 2, 1.99)
+wheel-2-1_steel pos=(-1.19, 0.5, 2.2) sz=(0.15, 2, 1.97)
+cabover-sleeper_18 pos=(0, 1.81, 0.69) sz=(1.2, 1.16, 2)
+cabover-sleeper_19 pos=(0, 2.13, -0.15) sz=(1.63, 1.67, 2)
+cabover-sleeper_20 pos=(0, 1.01, 0.44) sz=(0.98, 0.56, 2)
+cabover-sleeper_21 pos=(0, 2.1, -0.01) sz=(1.48, 1.86, 2)
+cabover-sleeper_22 pos=(0, 2.83, -0.88) sz=(2, 0.47, 0.89)
+Mesh pos=(1.11, 1.64, -0.7) sz=(0.05, 1.24, 2)
+cabover-sleeper_24 pos=(0, 0.94, -1.54) sz=(2, 0.18, 0.08)
+Mesh2 pos=(-1.11, 1.64, -0.7) sz=(0.05, 1.24, 2)
+cabover-sleeper_26 pos=(0, 3.28, -1.2) sz=(2, 0.09, 0.14)
+fifth pos=(0, 1.16, 1.3) sz=(2, 0.16, 2)
+2955
+files:
+s1.png
+s10.png
+s11.png
+s12.png
+s13.png
+s14.png
+s15.png
+s16.png
+s17.png
+s18.png
+s2.png
+s3.png
+s4.png
+s5.png
+s6.png
+s7.png
+s8.png
+s9.png
+save.cfg
+shader_cache
+vulkan
+
+files/shader_cache:
+BlitShaderRD
+BlurRasterShaderRD
+BokehDofRasterShaderRD
+CanvasOcclusionShaderRD
+CanvasSdfShaderRD
+CanvasShaderRD
+CopyShaderRD
+CopyToFbShaderRD
+CubeToDpShaderRD
+CubemapDownsamplerRasterShaderRD
+CubemapFilterRasterShaderRD
+CubemapRoughnessRasterShaderRD
+LuminanceReduceRasterShaderRD
+MotionVectorsShaderRD
+ParticlesCopyShaderRD
+ParticlesShaderRD
+SceneForwardMobileShaderRD
+ShadowFrustumShaderRD
+SkeletonShaderRD
+SkyShaderRD
+SortShaderRD
+SpecularMergeShaderRD
+TonemapShaderRD
+
+files/shader_cache/BlitShaderRD:
+c38d072813150b44f68e62e3e817478301bdc610f726865c2bd30016893c23dd
+
+files/shader_cache/BlitShaderRD/c38d072813150b44f68e62e3e817478301bdc610f726865c2bd30016893c23dd:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/BlurRasterShaderRD:
+75c3666e020d4b5d7c97877b1de5ad9472faa7b13219263dd3f6d34cbe2f2a47
+
+files/shader_cache/BlurRasterShaderRD/75c3666e020d4b5d7c97877b1de5ad9472faa7b13219263dd3f6d34cbe2f2a47:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/BokehDofRasterShaderRD:
+3a0c4909d4f78bf196dd03d24e4e8988e6ea3b9407fcf6f744e4555a572a2d3e
+
+files/shader_cache/BokehDofRasterShaderRD/3a0c4909d4f78bf196dd03d24e4e8988e6ea3b9407fcf6f744e4555a572a2d3e:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CanvasOcclusionShaderRD:
+8d85882a0a16a994d4dbfbf039ac0a836bf0316b46abeb4c74713b2dc9fe8aae
+
+files/shader_cache/CanvasOcclusionShaderRD/8d85882a0a16a994d4dbfbf039ac0a836bf0316b46abeb4c74713b2dc9fe8aae:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CanvasSdfShaderRD:
+81d57d77dd0b05a30ced4828a9654a5b1b7ae5a8ff63de242ca5c67c6393cc82
+
+files/shader_cache/CanvasSdfShaderRD/81d57d77dd0b05a30ced4828a9654a5b1b7ae5a8ff63de242ca5c67c6393cc82:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CanvasShaderRD:
+fdf86e0154a6d60a7669e4a6d04da5fac06d3c58f6852cc9b7abb80f7ce807d7
+
+files/shader_cache/CanvasShaderRD/fdf86e0154a6d60a7669e4a6d04da5fac06d3c58f6852cc9b7abb80f7ce807d7:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+45fb1ddc6499e56682916a355ce2839e61f42dfe.cache
+8a7277c8d3ac029b087c3fa9c55de85560be5119.cache
+9bcac378d4e61e619a04bca2518f348d5c571569.cache
+c58570947be7f76937b1582424c0fd3d81be0352.cache
+ddbe30d4d1be5d69b00075293fd27da8decd4af2.cache
+
+files/shader_cache/CopyShaderRD:
+d8b3a6ccb1614c3554da5c6a1023461410e81794b6d9d6ec97ab855604a49404
+
+files/shader_cache/CopyShaderRD/d8b3a6ccb1614c3554da5c6a1023461410e81794b6d9d6ec97ab855604a49404:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CopyToFbShaderRD:
+60be560581dd5bc4a727e9d0f342d190ced731fd1dafd635e628aca7811c7b41
+
+files/shader_cache/CopyToFbShaderRD/60be560581dd5bc4a727e9d0f342d190ced731fd1dafd635e628aca7811c7b41:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CubeToDpShaderRD:
+fe2a953b2193c290dcee1420d142fa46d56b9b3a3af3f6d5c2c457359a03f4a8
+
+files/shader_cache/CubeToDpShaderRD/fe2a953b2193c290dcee1420d142fa46d56b9b3a3af3f6d5c2c457359a03f4a8:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CubemapDownsamplerRasterShaderRD:
+c83531fb88906bbcb3f77a2dabb5b9fb8aa1618313aea4651bb2cd15fc97a190
+
+files/shader_cache/CubemapDownsamplerRasterShaderRD/c83531fb88906bbcb3f77a2dabb5b9fb8aa1618313aea4651bb2cd15fc97a190:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CubemapFilterRasterShaderRD:
+89fc2ab384dbce34afad4f9130f41162064e0e849fb4fd2e1ff6b7b63db1466d
+
+files/shader_cache/CubemapFilterRasterShaderRD/89fc2ab384dbce34afad4f9130f41162064e0e849fb4fd2e1ff6b7b63db1466d:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/CubemapRoughnessRasterShaderRD:
+eafe45003fb6eb84c25715ed7ae2887258f2481216c87f22d99a07670963e020
+
+files/shader_cache/CubemapRoughnessRasterShaderRD/eafe45003fb6eb84c25715ed7ae2887258f2481216c87f22d99a07670963e020:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/LuminanceReduceRasterShaderRD:
+3f10bf7346026b187b0d5da0426d634cdefe08851804026b9977d20fd22f3309
+
+files/shader_cache/LuminanceReduceRasterShaderRD/3f10bf7346026b187b0d5da0426d634cdefe08851804026b9977d20fd22f3309:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/MotionVectorsShaderRD:
+a2ac6b4108619eaa0b518ea579fb6076a5b7804ac51c635a2eca7cc6b4f37975
+
+files/shader_cache/MotionVectorsShaderRD/a2ac6b4108619eaa0b518ea579fb6076a5b7804ac51c635a2eca7cc6b4f37975:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/ParticlesCopyShaderRD:
+897b12236f0856ba1368b8267ca73b397a903d56f46811bcb1379e59cea8adab
+
+files/shader_cache/ParticlesCopyShaderRD/897b12236f0856ba1368b8267ca73b397a903d56f46811bcb1379e59cea8adab:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/ParticlesShaderRD:
+9a884a5d26fba431039b99123df99e7170cc0b0a2a506053cb4d1069e5b71f07
+
+files/shader_cache/ParticlesShaderRD/9a884a5d26fba431039b99123df99e7170cc0b0a2a506053cb4d1069e5b71f07:
+f128cab0b22fb7e0d9f023d6cdb81309be392d95.cache
+
+files/shader_cache/SceneForwardMobileShaderRD:
+e04583840967a102ad679c1f9dc8245ba93e8f93171efa7c1396096c3b1a597e
+
+files/shader_cache/SceneForwardMobileShaderRD/e04583840967a102ad679c1f9dc8245ba93e8f93171efa7c1396096c3b1a597e:
+0f1bcf11b9f7757773a7866f1cd2e297cb2acf5f.cache
+1bd7ae4211ed816f2f3b19afd38f726b5d9ef376.cache
+3327725e7c4cb591f9384f7b6e387e41d8b5a23b.cache
+3c5ee103eba7c114bda7d9c7e1dc4b9bfd45c688.cache
+4abd5a5598b42ea921cd4d3e2eec419dbeb3caa7.cache
+4aee911049f38ef02b9d22683dc20f530f2c8c40.cache
+5c3b5bb282898a2232bc6baaa8eff03e187cb979.cache
+7c7aeaaf1d75544d1ca2f13bb0bc0cf1b5e681da.cache
+7fb66440f65dac23b75016fc52fb82ae26e9393f.cache
+c2a3af90d63b7f1f9168c5149147abe99172c9dc.cache
+c911b2eb203b7525047b1fc26929407fb3d4191d.cache
+
+files/shader_cache/ShadowFrustumShaderRD:
+86a2575cf2f2ccc193f56d66178857259835e0306675b0f376d087117b467838
+
+files/shader_cache/ShadowFrustumShaderRD/86a2575cf2f2ccc193f56d66178857259835e0306675b0f376d087117b467838:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/SkeletonShaderRD:
+7f760a4d68298b02bfb28ffee808ee3b08b08381be2ecfad09f3e0f1cbbd923a
+
+files/shader_cache/SkeletonShaderRD/7f760a4d68298b02bfb28ffee808ee3b08b08381be2ecfad09f3e0f1cbbd923a:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/SkyShaderRD:
+b0f863cf430ad6d166ead9297de9c6924ec7c00858e7f2981f6e3aa23aa1e122
+
+files/shader_cache/SkyShaderRD/b0f863cf430ad6d166ead9297de9c6924ec7c00858e7f2981f6e3aa23aa1e122:
+03e3b11c69e24394b2d955a8c0ba85587bb70839.cache
+0b4853804ca518e6946db2675dd6b50da4828a87.cache
+71a2b0f5ee2b6fbaa6487f1ed619e10c52b07cee.cache
+de678811d1bad3cad4892a8db7b6ea0be197d51d.cache
+
+files/shader_cache/SortShaderRD:
+b5296582b7cbc09811204df4b0ddcc2d25619dd18008bac81eaa1d16b6ac049e
+
+files/shader_cache/SortShaderRD/b5296582b7cbc09811204df4b0ddcc2d25619dd18008bac81eaa1d16b6ac049e:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/SpecularMergeShaderRD:
+9d57330b0a9e24a163f5b3330e59b04e07009fdd025e530c668dea90fd72ffbb
+
+files/shader_cache/SpecularMergeShaderRD/9d57330b0a9e24a163f5b3330e59b04e07009fdd025e530c668dea90fd72ffbb:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/shader_cache/TonemapShaderRD:
+e5bd803fd1e52a5d7b06667bc2284ef386f1ae76beb0c368c15c1bcf74ac0096
+
+files/shader_cache/TonemapShaderRD/e5bd803fd1e52a5d7b06667bc2284ef386f1ae76beb0c368c15c1bcf74ac0096:
+087916079fba7c625e62b0c2cca570e0fb87c99a.cache
+
+files/vulkan:
